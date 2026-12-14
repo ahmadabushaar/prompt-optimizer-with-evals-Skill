@@ -8,6 +8,29 @@ Writes, tunes and evaluates system and agent prompts for Claude, OpenAI and Gemi
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in English; the agent answers in your language.
 
+## Features
+
+- Writes and tightens system prompts, agent prompts and reusable templates.
+- Captures the prompt's contract first (inputs, outputs, constraints) so improvements are measurable.
+- Ports prompts between Claude, OpenAI and Gemini, following each vendor's guidance.
+- Builds small evals so you can prove the new prompt is better.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Improve this system prompt for my support bot: ...
+
+> My agent ignores the output format half the time, fix the prompt
+
+> Port this OpenAI prompt to Claude
+
+> Write evals for this extraction prompt
+
+## What you get
+
+An improved prompt, a short list of what changed and why, and optional test cases.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -34,6 +57,8 @@ Apache-2.0. Based on the `prompt-optimizer` skill from [getsentry/sentry-skills]
 <div dir="rtl">
 
 ## بالعربي
+
+بتكتب وبتحسّن البرومبتات للوكلاء والـ system prompts، وبتنقلها بين Claude وOpenAI وGemini، وبتعمل اختبارات لتثبت التحسين.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/prompt-optimizer-with-evals-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
